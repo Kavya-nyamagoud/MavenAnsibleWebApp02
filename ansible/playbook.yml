@@ -4,7 +4,7 @@
   tasks:
     - name: Copy WAR file to Tomcat
       copy:
-        src: "/var/snap/jenkins/5042/workspace/MavenAnsibleWebApp02/target/MavenAnsibleWebApp02.war"
+        src: "/var/snap/jenkins/5047/workspace/MavenAnsibleWebApp02/target/MavenAnsibleWebApp02.war"
         dest: "/opt/tomcat/webapps/MavenAnsibleWebApp02.war"
         remote_src: no
 
