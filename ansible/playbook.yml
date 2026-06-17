@@ -8,8 +8,9 @@
         dest: "/opt/tomcat/webapps/MavenAnsibleWebApp02.war"
         remote_src: no
 
-     - name: Stop Tomcat 
-      shell: /opt/tomcat/bin/shutdown.sh 
-      ignore_errors: yes 
-    - name: Start Tomcat 
+    - name: Stop Tomcat
+      shell: /opt/tomcat/bin/shutdown.sh
+      ignore_errors: yes
+
+    - name: Start Tomcat
       shell: /opt/tomcat/bin/startup.sh
